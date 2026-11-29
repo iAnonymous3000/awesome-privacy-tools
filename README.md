@@ -423,6 +423,9 @@ NextDNS offers customizable DNS services, including ad-blocking, security protec
 #### [MullvadDNS](https://mullvad.net/en/help/dns-over-https-and-dns-over-tls/)
 MullvadDNS offers DNS over HTTPS (DoH) and DNS over TLS (DoT), focusing on privacy and security. It features QNAME minimization, basic ad-blocking, and is available to everyone, not just Mullvad VPN users.
 
+#### [vDNS](https://vdns.one/)
+vDNS is a 100% on-device encrypted DNS-over-HTTPS (RFC 8484) app for iPhone and iPad using Apple's local Network Extension with zero remote VPN servers and zero query logging. It also offers free, zero-logging browser utilities including a local [Apple .mobileconfig DNS Profile Generator](https://vdns.one/tools/mobileconfig-generator) and a live [DoH Latency Test](https://vdns.one/tools/dns-test).
+
 ### Team Collaboration
 
 #### [Mattermost](https://mattermost.com/)
