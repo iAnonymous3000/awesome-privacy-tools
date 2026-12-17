@@ -274,6 +274,9 @@ PhotoPrism is an AI-powered photo app for organizing and sharing your photos pri
 #### [Piwigo](https://piwigo.org/)
 Piwigo is an open-source photo gallery software for the web, offering powerful features to publish and manage your collection of pictures securely. It provides a customizable platform for photographers, organizations, and teams to store, categorize, and share their photos with flexibility and control over privacy.
 
+#### [GetResizer](https://getresizer.com/)
+GetResizer is a suite of browser-based image tools — resize, compress, convert, crop and color-pick — that run entirely on your device. Photos are processed locally and never uploaded to any server, so there is nothing to trust: no account, no upload, no watermark.
+
 ### Secure QR Code Scanner
 
 #### [Binary Eye](https://github.com/markusfisch/BinaryEye)
