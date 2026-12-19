@@ -557,6 +557,10 @@ Syncthing is an open
 
 -source tool for private, secure file synchronization. It allows you to synchronize files across multiple devices without the need for a central server, ensuring your data remains private.
 
+#### [Gibbit](https://play.google.com/store/apps/details?id=app.gibbit.share)
+
+Sends photos, files, folders, text, and installed apps between nearby phones over Wi-Fi Direct, Bluetooth, or local Wi-Fi. No account and no cloud copy. A browser on the same network can join with a PIN.
+
 ### Video Streaming
 
 #### [PeerTube](https://joinpeertube.org/)
