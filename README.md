@@ -92,6 +92,9 @@ Mozilla Monitor allows users to check if their email addresses have been part of
 #### [DeleteMe](https://joindeleteme.com/)
 DeleteMe, offered by Abine, is a subscription service that assists users in removing their personal information from data broker websites. It actively monitors and removes personal data from these sites to help users reclaim their online privacy.
 
+#### [f*ck_data_brokers](https://databrokers.dev/)
+f*ck_data_brokers is a free, MIT-licensed Python CLI and MCP server that runs locally, drafts and sends legal deletion and opt-out requests, tracks replies, and prepares reminders. It does not scan for exposures or independently verify deletion. The [source code is on GitHub](https://github.com/gary23w/f-ck_data_brokers).
+
 ### Websites, Apps & Files Safety Check
 
 #### [VirusTotal](https://www.virustotal.com/)
