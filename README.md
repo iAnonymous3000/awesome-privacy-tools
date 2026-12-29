@@ -135,6 +135,9 @@ By the EFF, investigates browser fingerprint uniqueness and its trackability, te
 #### [BrowserLeaks.com](https://browserleaks.com/)
 Provides detailed insights into what personal data your browser leaks, covering a wide range of potential leaks and offering advice on mitigating these privacy risks for enhanced online anonymity and security.
 
+#### [WeThePurple Browser Privacy Check](https://wethepurple.org/browser-privacy-check)
+Shows browser-exposed signals such as language, time zone and screen dimensions when the visitor starts the check. It does not estimate fingerprint uniqueness or compare the result with a population.
+
 #### [DeviceInfo](https://www.deviceinfo.me/)
 Provides detailed information about your device's hardware and software configuration, enabling users to perform security testing, privacy testing, and troubleshooting. DeviceInfo helps in identifying potential security vulnerabilities by offering insights into the system's setup and any discrepancies from expected security standards.
 
